@@ -1,6 +1,8 @@
-# Hi there, I'm Aditya 👋
+# Hi there, I'm Aditya Kumar Jha 👋
 
-Engineer **_@JioHotstar_.** ex:**_@Razorpay_.**
+Software Engineer at **Deel**. Founder of [MagicSell.ai](https://magicsell.ai). ex: **JioHotstar**, **Razorpay**.
+
+Website and blog: [adijha.com](https://adijha.com)
 
 - Always looking ahead to learn & experience something new.
 
